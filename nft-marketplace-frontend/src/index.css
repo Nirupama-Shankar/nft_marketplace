@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand: deep violet for primary actions and royalty/trust signals */
+  --color-brand-50: #eeedfe;
+  --color-brand-100: #cecbf6;
+  --color-brand-200: #afa9ec;
+  --color-brand-400: #7f77dd;
+  --color-brand-600: #534ab7;
+  --color-brand-800: #3c3489;
+  --color-brand-900: #26215c;
+
+  /* Royalty/success: teal, used for "royalty enforced" and earnings signals */
+  --color-royalty-50: #e1f5ee;
+  --color-royalty-100: #9fe1cb;
+  --color-royalty-600: #0f6e56;
+  --color-royalty-800: #085041;
+
+  /* Warm accent: coral, used sparingly for live/attention states */
+  --color-accent-50: #faece7;
+  --color-accent-200: #f0997b;
+  --color-accent-600: #993c1d;
+
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: #fafaf8;
+  color: #18181b;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
